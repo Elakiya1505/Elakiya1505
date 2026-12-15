@@ -33,8 +33,6 @@ I am passionate about software quality and building reliable, scalable and maint
 
 ---
 
-## 🏆 Certifications
-
 
 ## 🏆 Certifications
 
