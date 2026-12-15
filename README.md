@@ -35,8 +35,13 @@ I am passionate about software quality and building reliable, scalable and maint
 
 ## 🏆 Certifications
 
-- **ISTQB® Certified Tester Foundation Level (CTFL) v4.0**
-- **ISTQB® Certified Tester Advanced Level – Test Automation Engineering (CTAL-TAE) v2.0**
+
+## 🏆 Certifications
+
+- **ISTQB® Certified Tester Foundation Level (CTFL) v4.0** — [Verify Credential](https://app.skillsclub.com/credential/317453-81275b01bb4cf35830232cc4333a71090bcc9826b6b720f12ad6512213ce829e)
+
+- **ISTQB® Certified Tester Advanced Level – Test Automation Engineering (CTAL-TAE) v2.0** — [Verify Credential](https://wallet.examunit.com/credentials/QbFBzMA48c)
+
 - **ISTQB® Certified Tester AI Testing (CT-AI) v2.0** — [Verify Credential](https://wallet.examunit.com/credentials/EpDxKphxLZ)
 
 ---
