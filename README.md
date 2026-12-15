@@ -107,6 +107,43 @@ I am passionate about software quality and building reliable, scalable and maint
 
 ## 🚀 Featured Automation Projects
 
+
+---
+
+### 🤖 Playwright AI-Driven Automation
+
+[View Repository](https://github.com/Elakiya1505/Playwright_AI_Driven_Automation)
+
+An AI-driven test automation project exploring the integration
+of artificial intelligence with Playwright to improve web
+application testing and automation workflows.
+
+**Key Focus Areas:**
+
+- AI-driven test automation
+- Playwright automation
+- Intelligent testing approaches
+- AI-assisted software quality engineering
+
+---
+
+### 🔗 API Test Automation
+
+[View Repository](https://github.com/Elakiya1505/APITestAutomation)
+
+An API test automation project focused on validating
+API functionality, reliability and response correctness.
+
+**Key Focus Areas:**
+
+- API automation testing
+- Request and response validation
+- Functional testing
+- Automated API test execution
+
+---
+
+
 ### 🎭 Playwright Ecommerce Automation Framework – TypeScript
 
 [View Repository](https://github.com/Elakiya1505/ecommerce-playwright-pom-framework-typescript)
