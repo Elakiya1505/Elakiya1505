@@ -2,7 +2,7 @@
 <h1 align="center">Hi there, I'm Elakiya Krishnaraj 👋</h1>
 
 <h3 align="center">
-QA Automation Engineer | Ex-Cisco | 3x ISTQB® Certified
+QA Automation Engineer | Ex-Cisco | 4x ISTQB® Certified
 </h3>
 
 <p align="center">
