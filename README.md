@@ -46,6 +46,7 @@ I am passionate about software quality and building reliable, scalable and maint
 
 - **ISTQB® Certified Tester AI Testing (CT-AI) v2.0** — [Verify Credential](https://wallet.examunit.com/credentials/EpDxKphxLZ)
 
+- **ISTQB® Certified Tester – Mobile Application Testing (CT-MAT)** — [26-139423)](https://wallet.examunit.com/credentials/Sz4TkPIszO)
 ---
 
 ## 🛠️ Technical Skills
